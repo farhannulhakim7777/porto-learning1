@@ -329,12 +329,12 @@ nav ul a.cta-nav:hover {
 
 .profile-img-wrap {
   position: relative;
-  width: 190px; height: 220px;
+  width: 320px; height: 380px;
   flex-shrink: 0;
 }
 
 .profile-img {
-  width: 190px; height: 220px;
+  width: 320px; height: 380px;
   border-radius: var(--r-lg);
   object-fit: cover;
   object-position: center 15%;
@@ -803,12 +803,17 @@ nav ul a.cta-nav:hover {
 
 .icon-html { color: #E34F26; }
 .icon-js   { color: #F7DF1E; }
+.icon-react { color: #61DAFB; }
+.icon-ts   { color: #3178C6; }
+.icon-php  { color: #777BB4; }
+.icon-mysql { color: #4479A1; }
 .icon-css  { color: #264DE4; }
 .icon-git  { color: #F05032; }
 .icon-xl   { color: #217346; }
 .icon-fin  { color: #4ade80; }
 .icon-doc  { color: #f59e0b; }
 .icon-data { color: #a78bfa; }
+.icon-marketing { color: #f472b6; }
 
 /* ══════════════════════════════════════
    PROJECTS SECTION
@@ -1354,8 +1359,8 @@ footer {
   .navbar { padding: 16px 20px; }
   .navbar.scrolled { padding: 12px 20px; }
 
-  .profile-img-wrap { width: 160px; height: 190px; }
-  .profile-img { width: 160px; height: 190px; }
+  .profile-img-wrap { width: 220px; height: 260px; }
+  .profile-img { width: 220px; height: 260px; }
 
   .about-right { grid-template-columns: 1fr; }
   .proj-header-right { display: none; }
