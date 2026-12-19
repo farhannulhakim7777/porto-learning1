@@ -161,7 +161,7 @@ function openAndDownloadCV(event) {
   setTimeout(() => {
     const a = document.createElement('a')
     a.href = url
-    a.download = 'FARHANNULHAKIM_CV.pdf'
+    a.download = 'CV_Farhan_Nul_Hakim.pdf'
     document.body.appendChild(a)
     a.click()
     document.body.removeChild(a)
